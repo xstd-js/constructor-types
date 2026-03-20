@@ -1,4 +1,4 @@
-export type Constructor<GArguments extends readonly any[], GInstance> = abstract new (
+export type Constructor<GArguments extends readonly any[], GInstance> = new (
   ...args: GArguments
 ) => GInstance;
 

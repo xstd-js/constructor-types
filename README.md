@@ -25,7 +25,7 @@ npm install @xstd/constructor-types --save
 ## 📜 Documentation
 
 ```ts
-type Constructor<GArguments extends readonly any[], GInstance> = abstract new (
+type Constructor<GArguments extends readonly any[], GInstance> = new (
 ...args: GArguments
 ) => GInstance;
 ```
